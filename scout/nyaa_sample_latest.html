@@ -1,0 +1,1873 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<title>Browse :: Nyaa</title>
+
+		<meta name="viewport" content="width=480px">
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<link rel="shortcut icon" type="image/png" href="/static/favicon.png">
+		<link rel="icon" type="image/png" href="/static/favicon.png">
+		<link rel="mask-icon" href="/static/pinned-tab.svg" color="#3582F7">
+		<link rel="alternate" type="application/rss+xml" href="https://nyaa.si/?page=rss&amp;c=1_4&amp;f=0" />
+
+		<meta property="og:site_name" content="Nyaa">
+		<meta property="og:title" content="Browse :: Nyaa">
+		<meta property="og:image" content="/static/img/avatar/default.png">
+<meta name="description" content="A BitTorrent community focused on Eastern Asian media including anime, manga, music, and more">
+<meta name="keywords" content="torrents, bittorrent, torrent, anime, manga, sukebei, download, nyaa, magnet, magnets">
+<meta property="og:description" content="Nyaa homepage">
+
+		<!-- Bootstrap core CSS -->
+		<!--
+			Note: This has been customized at http://getbootstrap.com/customize/ to
+			set the column breakpoint to tablet mode, instead of mobile. This is to
+			make the navbar not look awful on tablets.
+		-->
+		<link href="/static/css/bootstrap.min.css?t=1608007388" rel="stylesheet" id="bsThemeLink">
+		<link href="/static/css/bootstrap-xl-mod.css?t=1608007388" rel="stylesheet">
+		<!--
+			This theme changer script needs to be inline and right under the above stylesheet link to prevent FOUC (Flash Of Unstyled Content)
+			Development version is commented out in static/js/main.js at the bottom of the file
+		-->
+		<script>function toggleDarkMode(){"dark"===localStorage.getItem("theme")?setThemeLight():setThemeDark()}function setThemeDark(){bsThemeLink.href="/static/css/bootstrap-dark.min.css?t=1608007388",localStorage.setItem("theme","dark"),document.body!==null&&document.body.classList.add('dark')}function setThemeLight(){bsThemeLink.href="/static/css/bootstrap.min.css?t=1608007388",localStorage.setItem("theme","light"),document.body!==null&&document.body.classList.remove('dark')}if("undefined"!=typeof Storage){var bsThemeLink=document.getElementById("bsThemeLink");"dark"===localStorage.getItem("theme")&&setThemeDark()}</script>
+		<script>window.markdown_proxy_images=true;</script>
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-select/1.12.2/css/bootstrap-select.min.css" integrity="sha256-an4uqLnVJ2flr7w0U74xiF4PJjO2N5Df91R2CUmCLCA=" crossorigin="anonymous" />
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" integrity="sha256-eZrrJcwDc/3uDhsdt61sL2oOBY362qM3lon1gyExkL0=" crossorigin="anonymous" />
+
+		<!-- Custom styles for this template -->
+		<link href="/static/css/main.css?t=1683696976" rel="stylesheet">
+
+		<!-- Core JavaScript -->
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js" integrity="sha256-hwg4gsxgFZhOsEEamdOYGBf13FyQuiTwlAQgxVSNgt4=" crossorigin="anonymous"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/js/bootstrap.min.js" integrity="sha256-U5ZEeKfGNOja007MMD3YBI0A3OSZOQbeG6z2f2Y0hu8=" crossorigin="anonymous"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/markdown-it/8.3.1/markdown-it.min.js" integrity="sha256-3WZyZQOe+ql3pLo90lrkRtALrlniGdnf//gRpW0UQks=" crossorigin="anonymous"></script>
+		<!-- Modified to not apply border-radius to selectpickers and stuff so our navbar looks cool -->
+		<script src="/static/js/bootstrap-select.min.js?t=1623304983"></script>
+		<script src="/static/js/main.min.js?t=1683696976"></script>
+
+		<!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+		<!--[if lt IE 9]>
+			<script src="https://oss.maxcdn.com/html5shiv/3.7.3/html5shiv.min.js"></script>
+			<script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+		<![endif]-->
+
+		<link rel="search" type="application/opensearchdescription+xml" title="Nyaa.si" href="/static/search.xml">
+	</head>
+	<body>
+		<!-- Fixed navbar -->
+		<nav class="navbar navbar-default navbar-static-top navbar-inverse">
+			<div class="container">
+				<div class="navbar-header">
+					<button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar">
+					<span class="sr-only">Toggle navigation</span>
+					<span class="icon-bar"></span>
+					<span class="icon-bar"></span>
+					<span class="icon-bar"></span>
+					</button>
+					<a class="navbar-brand" href="/">Nyaa</a>
+				</div><!--/.navbar-header -->
+				<div id="navbar" class="navbar-collapse collapse">
+					<ul class="nav navbar-nav">
+						<li ><a href="/upload">Upload</a></li>
+						<li class="dropdown">
+							<a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+								Info
+								<span class="caret"></span>
+							</a>
+							<ul class="dropdown-menu">
+								<li ><a href="/rules">Rules</a></li>
+								<li ><a href="/help">Help</a></li>
+							</ul>
+						</li>
+						<li><a href="/?page=rss&amp;c=1_4&amp;f=0">RSS</a></li>
+						<li><a href="https://twitter.com/NyaaV2">Twitter</a></li>
+						<li><a href="//sukebei.nyaa.si">Fap</a></li>
+					</ul>
+
+					<ul class="nav navbar-nav navbar-right">
+						<li class="dropdown">
+							<a href="#" class="dropdown-toggle visible-lg visible-sm visible-xs" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+								<i class="fa fa-user fa-fw"></i>
+								Guest
+								<span class="caret"></span>
+							</a>
+							<a href="#" class="dropdown-toggle hidden-lg hidden-sm hidden-xs" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+								<i class="fa fa-user fa-fw"></i>
+								<span class="caret"></span>
+							</a>
+							<ul class="dropdown-menu">
+								<li>
+									<a href="/login">
+										<i class="fa fa-sign-in fa-fw"></i>
+										Login
+									</a>
+								</li>
+								<li>
+									<a href="/register">
+										<i class="fa fa-pencil fa-fw"></i>
+										Register
+									</a>
+								</li>
+							</ul>
+						</li>
+					</ul>
+
+
+
+					<div class="search-container visible-xs visible-sm">
+						<form class="navbar-form navbar-right form" action="/" method="get">
+
+							<input type="text" class="form-control" name="q" placeholder="Search..." value="">
+							<br>
+
+							<select class="form-control" title="Filter" data-width="120px" name="f">
+								<option value="0" title="No filter" selected>No filter</option>
+								<option value="1" title="No remakes" >No remakes</option>
+								<option value="2" title="Trusted only" >Trusted only</option>
+							</select>
+
+							<br>
+
+							<select class="form-control" title="Category" data-width="200px" name="c">
+								<option value="0_0" title="All categories" selected>
+									All categories
+								</option>
+								<option value="1_0" title="Anime" >
+									Anime
+								</option>
+								<option value="1_1" title="Anime - AMV" >
+									- Anime Music Video
+								</option>
+								<option value="1_2" title="Anime - English" >
+									- English-translated
+								</option>
+								<option value="1_3" title="Anime - Non-English" >
+									- Non-English-translated
+								</option>
+								<option value="1_4" title="Anime - Raw" selected>
+									- Raw
+								</option>
+								<option value="2_0" title="Audio" >
+									Audio
+								</option>
+								<option value="2_1" title="Audio - Lossless" >
+									- Lossless
+								</option>
+								<option value="2_2" title="Audio - Lossy" >
+									- Lossy
+								</option>
+								<option value="3_0" title="Literature" >
+									Literature
+								</option>
+								<option value="3_1" title="Literature - English" >
+									- English-translated
+								</option>
+								<option value="3_2" title="Literature - Non-English" >
+									- Non-English-translated
+								</option>
+								<option value="3_3" title="Literature - Raw" >
+									- Raw
+								</option>
+								<option value="4_0" title="Live Action" >
+									Live Action
+								</option>
+								<option value="4_1" title="Live Action - English" >
+									- English-translated
+								</option>
+								<option value="4_2" title="Live Action - Idol/PV" >
+									- Idol/Promotional Video
+								</option>
+								<option value="4_3" title="Live Action - Non-English" >
+									- Non-English-translated
+								</option>
+								<option value="4_4" title="Live Action - Raw" >
+									- Raw
+								</option>
+								<option value="5_0" title="Pictures" >
+									Pictures
+								</option>
+								<option value="5_1" title="Pictures - Graphics" >
+									- Graphics
+								</option>
+								<option value="5_2" title="Pictures - Photos" >
+									- Photos
+								</option>
+								<option value="6_0" title="Software" >
+									Software
+								</option>
+								<option value="6_1" title="Software - Apps" >
+									- Applications
+								</option>
+								<option value="6_2" title="Software - Games" >
+									- Games
+								</option>
+							</select>
+
+							<br>
+
+							<button class="btn btn-primary form-control" type="submit">
+								<i class="fa fa-search fa-fw"></i> Search
+							</button>
+						</form>
+					</div><!--/.search-container -->
+
+					<form class="navbar-form navbar-right form" action="/" method="get">
+						<div class="input-group search-container hidden-xs hidden-sm">
+							<div class="input-group-btn nav-filter" id="navFilter-criteria">
+								<select class="selectpicker show-tick" title="Filter" data-width="120px" name="f">
+									<option value="0" title="No filter" selected>No filter</option>
+									<option value="1" title="No remakes" >No remakes</option>
+									<option value="2" title="Trusted only" >Trusted only</option>
+								</select>
+							</div>
+
+							<div class="input-group-btn nav-filter" id="navFilter-category">
+								<!--
+									On narrow viewports, there isn't enough room to fit the full stuff in the selectpicker, so we show a full-width one on wide viewports, but squish it on narrow ones.
+								-->
+								<select class="selectpicker show-tick" title="Category" data-width="130px" name="c">
+									<option value="0_0" title="All categories" selected>
+										All categories
+									</option>
+									<option value="1_0" title="Anime" >
+										Anime
+									</option>
+									<option value="1_1" title="Anime - AMV" >
+										- Anime Music Video
+									</option>
+									<option value="1_2" title="Anime - English" >
+										- English-translated
+									</option>
+									<option value="1_3" title="Anime - Non-English" >
+										- Non-English-translated
+									</option>
+									<option value="1_4" title="Anime - Raw" selected>
+										- Raw
+									</option>
+									<option value="2_0" title="Audio" >
+										Audio
+									</option>
+									<option value="2_1" title="Audio - Lossless" >
+										- Lossless
+									</option>
+									<option value="2_2" title="Audio - Lossy" >
+										- Lossy
+									</option>
+									<option value="3_0" title="Literature" >
+										Literature
+									</option>
+									<option value="3_1" title="Literature - English" >
+										- English-translated
+									</option>
+									<option value="3_2" title="Literature - Non-English" >
+										- Non-English-translated
+									</option>
+									<option value="3_3" title="Literature - Raw" >
+										- Raw
+									</option>
+									<option value="4_0" title="Live Action" >
+										Live Action
+									</option>
+									<option value="4_1" title="Live Action - English" >
+										- English-translated
+									</option>
+									<option value="4_2" title="Live Action - Idol/PV" >
+										- Idol/Promotional Video
+									</option>
+									<option value="4_3" title="Live Action - Non-English" >
+										- Non-English-translated
+									</option>
+									<option value="4_4" title="Live Action - Raw" >
+										- Raw
+									</option>
+									<option value="5_0" title="Pictures" >
+										Pictures
+									</option>
+									<option value="5_1" title="Pictures - Graphics" >
+										- Graphics
+									</option>
+									<option value="5_2" title="Pictures - Photos" >
+										- Photos
+									</option>
+									<option value="6_0" title="Software" >
+										Software
+									</option>
+									<option value="6_1" title="Software - Apps" >
+										- Applications
+									</option>
+									<option value="6_2" title="Software - Games" >
+										- Games
+									</option>
+								</select>
+							</div>
+							<input type="text" class="form-control search-bar" name="q" placeholder="Search..." value="" />
+							<div class="input-group-btn search-btn">
+								<button class="btn btn-primary" type="submit">
+									<i class="fa fa-search fa-fw"></i>
+								</button>
+							</div>
+						</div>
+					</form>
+				</div><!--/.nav-collapse -->
+			</div><!--/.container -->
+		</nav>
+
+		<div class="container">
+
+
+
+
+
+<div class="table-responsive">
+	<table class="table table-bordered table-hover table-striped torrent-list">
+		<thead>
+			<tr>
+				<th class="hdr-category text-center" style="width:80px;">Category</th>
+				<th class="hdr-name" style="width:auto;">Name</th>
+				<th class="hdr-comments sorting text-center" title="Comments" style="width:50px;"><a href="/?f=0&amp;c=1_4&amp;q=&amp;s=comments&amp;o=desc"></a><i class="fa fa-comments-o"></i></th>
+				<th class="hdr-link text-center" style="width:70px;">Link</th>
+				<th class="hdr-size sorting text-center" style="width:100px;"><a href="/?f=0&amp;c=1_4&amp;q=&amp;s=size&amp;o=desc"></a>Size</th>
+				<th class="hdr-date sorting_desc text-center" title="In UTC" style="width:140px;"><a href="/?f=0&amp;c=1_4&amp;q=&amp;s=id&amp;o=asc"></a>Date</th>
+
+				<th class="hdr-seeders sorting text-center" title="Seeders" style="width:50px;"><a href="/?f=0&amp;c=1_4&amp;q=&amp;s=seeders&amp;o=desc"></a><i class="fa fa-arrow-up" aria-hidden="true"></i></th>
+				<th class="hdr-leechers sorting text-center" title="Leechers" style="width:50px;"><a href="/?f=0&amp;c=1_4&amp;q=&amp;s=leechers&amp;o=desc"></a><i class="fa fa-arrow-down" aria-hidden="true"></i></th>
+				<th class="hdr-downloads sorting text-center" title="Completed downloads" style="width:50px;"><a href="/?f=0&amp;c=1_4&amp;q=&amp;s=downloads&amp;o=desc"></a><i class="fa fa-check" aria-hidden="true"></i></th>
+			</tr>
+		</thead>
+		<tbody>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200896" title="[Ioroid] Hen Zemi OAD (HenSemi Henzemi OVA) [AMZN WEB-DL 1080p AVC E-AC3]">[Ioroid] Hen Zemi OAD (HenSemi Henzemi OVA) [AMZN WEB-DL 1080p AVC E-AC3]</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200896.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:8c3e33bc74ebab558c93020fe98d7298083b2675&amp;dn=%5BIoroid%5D%20Hen%20Zemi%20OAD%20%28HenSemi%20Henzemi%20OVA%29%20%5BAMZN%20WEB-DL%201080p%20AVC%20E-AC3%5D&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">3.6 GiB</td>
+				<td class="text-center" data-timestamp="1798176004">2026-12-25 05:20</td>
+
+				<td class="text-center">2</td>
+				<td class="text-center">19</td>
+				<td class="text-center">1</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200838" title="[BDMV] Koukaku Kidoutai (2026) - TV + SP [JP] | The Ghost in the Shell / 攻殻機動隊">[BDMV] Koukaku Kidoutai (2026) - TV + SP [JP] | The Ghost in the Shell / 攻殻機動隊</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200838.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:de13820675607474a8a9e3b40e999b343e483091&amp;dn=%5BBDMV%5D%20Koukaku%20Kidoutai%20%282026%29%20-%20TV%20%2B%20SP%20%5BJP%5D%20%7C%20The%20Ghost%20in%20the%20Shell%20%2F%20%E6%94%BB%E6%AE%BB%E6%A9%9F%E5%8B%95%E9%9A%8A&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">81.9 GiB</td>
+				<td class="text-center" data-timestamp="1798145644">2026-12-24 20:54</td>
+
+				<td class="text-center">19</td>
+				<td class="text-center">125</td>
+				<td class="text-center">45</td>
+			</tr>
+			<tr class="success">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200757#comments" class="comments" title="2 comments">
+						<i class="fa fa-comments-o"></i>2</a>
+					<a href="/view/2200757" title="[Okay-Raws] Monster (Box 3) (DVD 576p)">[Okay-Raws] Monster (Box 3) (DVD 576p)</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200757.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:7f13567178c37be428ac0c25b6dc9d833373a9f3&amp;dn=%5BOkay-Raws%5D%20Monster%20%28Box%203%29%20%28DVD%20576p%29&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">9.2 GiB</td>
+				<td class="text-center" data-timestamp="1798130627">2026-12-24 16:43</td>
+
+				<td class="text-center">8</td>
+				<td class="text-center">12</td>
+				<td class="text-center">32</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200748" title="[AsukaRaws] Tsuihou sareta Tensei Juukishi - 26 (WEB-DL 1280x720 x264 AAC)">[AsukaRaws] Tsuihou sareta Tensei Juukishi - 26 (WEB-DL 1280x720 x264 AAC)</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200748.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:b683988afdfa9512bb8a3c06bbb95993bdd32f67&amp;dn=%5BAsukaRaws%5D%20Tsuihou%20sareta%20Tensei%20Juukishi%20-%2026%20%28WEB-DL%201280x720%20x264%20AAC%29&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">354.1 MiB</td>
+				<td class="text-center" data-timestamp="1798128964">2026-12-24 16:16</td>
+
+				<td class="text-center">97</td>
+				<td class="text-center">19</td>
+				<td class="text-center">823</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200729" title="[AsukaRaws] Koori no Jouheki - 27 (WEB-DL 1280x720 x264 AAC)">[AsukaRaws] Koori no Jouheki - 27 (WEB-DL 1280x720 x264 AAC)</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200729.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:ccbb37a7e49744e4423ab65027919368a625f9cc&amp;dn=%5BAsukaRaws%5D%20Koori%20no%20Jouheki%20-%2027%20%28WEB-DL%201280x720%20x264%20AAC%29&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">297.6 MiB</td>
+				<td class="text-center" data-timestamp="1798128243">2026-12-24 16:04</td>
+
+				<td class="text-center">75</td>
+				<td class="text-center">20</td>
+				<td class="text-center">538</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200711" title="[shincaps] Isekai no Sata wa Shachiku Shidai - OVA (BS11 1920x1080 MPEG2 AAC).ts">[shincaps] Isekai no Sata wa Shachiku Shidai - OVA (BS11 1920x1080 MPEG2 AAC).ts</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200711.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:f2e5110bf2db7bb280db8c08db33ada18ad1f254&amp;dn=%5Bshincaps%5D%20Isekai%20no%20Sata%20wa%20Shachiku%20Shidai%20-%20OVA%20%28BS11%201920x1080%20MPEG2%20AAC%29.ts&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">4.1 GiB</td>
+				<td class="text-center" data-timestamp="1798128046">2026-12-24 16:00</td>
+
+				<td class="text-center">4</td>
+				<td class="text-center">11</td>
+				<td class="text-center">18</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200688" title="[shincaps] Tetsuryou! meet with Tetsudou Musume - 12 (BS-FUJI 1440x1080 MPEG2 AAC).ts">[shincaps] Tetsuryou! meet with Tetsudou Musume - 12 (BS-FUJI 1440x1080 MPEG2 AAC).ts</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200688.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:7171d2a522eaafbfbf3aca9381f2b2cbca796112&amp;dn=%5Bshincaps%5D%20Tetsuryou%21%20meet%20with%20Tetsudou%20Musume%20-%2012%20%28BS-FUJI%201440x1080%20MPEG2%20AAC%29.ts&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">3.7 GiB</td>
+				<td class="text-center" data-timestamp="1798126249">2026-12-24 15:30</td>
+
+				<td class="text-center">4</td>
+				<td class="text-center">2</td>
+				<td class="text-center">21</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200685" title="[ToonsHub] Mazenchu S01E12 1080p AMZN WEB-DL DDP2.0 H.264">[ToonsHub] Mazenchu S01E12 1080p AMZN WEB-DL DDP2.0 H.264</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200685.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:4ab096b8e86a3d6fab56d7c50a19f97c22466fb6&amp;dn=%5BToonsHub%5D%20Mazenchu%20S01E12%201080p%20AMZN%20WEB-DL%20DDP2.0%20H.264&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">34.7 MiB</td>
+				<td class="text-center" data-timestamp="1798124506">2026-12-24 15:01</td>
+
+				<td class="text-center">9</td>
+				<td class="text-center">2</td>
+				<td class="text-center">60</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200683" title="[shincaps] Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru. - 12 (AT-X 1440x1080 MPEG2 AAC).ts">[shincaps] Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru. - 12 (AT-X 1440x1080 MPEG2 AAC).ts</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200683.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:26ee29862676a49b2eba30088d9946969fe14b90&amp;dn=%5Bshincaps%5D%20Tsuihou%20Sareta%20Cheat%20Fuyo%20Majutsushi%20wa%20Kimama%20na%20Second%20Life%20wo%20Ouka%20Suru.%20-%2012%20%28AT-X%201440x1080%20MPEG2%20AAC%29.ts&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">2.0 GiB</td>
+				<td class="text-center" data-timestamp="1798124447">2026-12-24 15:00</td>
+
+				<td class="text-center">4</td>
+				<td class="text-center">4</td>
+				<td class="text-center">14</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200680" title="[shincaps] Sasaki to Pii-chan Season2 - 12 (BS-NTV 1440x1080 MPEG2 AAC).ts">[shincaps] Sasaki to Pii-chan Season2 - 12 (BS-NTV 1440x1080 MPEG2 AAC).ts</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200680.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:c56a823c08f375c445087844468d8ffe244562ca&amp;dn=%5Bshincaps%5D%20Sasaki%20to%20Pii-chan%20Season2%20-%2012%20%28BS-NTV%201440x1080%20MPEG2%20AAC%29.ts&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">2.5 GiB</td>
+				<td class="text-center" data-timestamp="1798122656">2026-12-24 14:30</td>
+
+				<td class="text-center">3</td>
+				<td class="text-center">5</td>
+				<td class="text-center">15</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200679" title="[shincaps] Kyouran Reijou Nia Liston ~Byoujaku Reijou ni Tensei Shita Kamigoroshi no Bujin no Karei Naru Musouroku~ - 12 (AT-X 1440x1080 MPEG2 AAC).ts">[shincaps] Kyouran Reijou Nia Liston ~Byoujaku Reijou ni Tensei Shita Kamigoroshi no Bujin no Karei Naru Musouroku~ - 12 (AT-X 1440x1080 MPEG2 AAC).ts</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200679.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:e53620bafec47044800fd5755f710f159e1567cb&amp;dn=%5Bshincaps%5D%20Kyouran%20Reijou%20Nia%20Liston%20~Byoujaku%20Reijou%20ni%20Tensei%20Shita%20Kamigoroshi%20no%20Bujin%20no%20Karei%20Naru%20Musouroku~%20-%2012%20%28AT-X%201440x1080%20MPEG2%20AAC%29.ts&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">2.0 GiB</td>
+				<td class="text-center" data-timestamp="1798122652">2026-12-24 14:30</td>
+
+				<td class="text-center">6</td>
+				<td class="text-center">6</td>
+				<td class="text-center">21</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200674" title="[shincaps] Majutsushi Kunon wa Mieteiru - 01 (AT-X 1440x1080 MPEG2 AAC).ts">[shincaps] Majutsushi Kunon wa Mieteiru - 01 (AT-X 1440x1080 MPEG2 AAC).ts</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200674.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:00f78799736c692dc2cf795f58c5d4d3155886c7&amp;dn=%5Bshincaps%5D%20Majutsushi%20Kunon%20wa%20Mieteiru%20-%2001%20%28AT-X%201440x1080%20MPEG2%20AAC%29.ts&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">1.9 GiB</td>
+				<td class="text-center" data-timestamp="1798120857">2026-12-24 14:00</td>
+
+				<td class="text-center">9</td>
+				<td class="text-center">3</td>
+				<td class="text-center">24</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200673" title="[shincaps] Choujun! Choujou-senpai - 12 (AT-X 1440x1080 MPEG2 AAC).ts">[shincaps] Choujun! Choujou-senpai - 12 (AT-X 1440x1080 MPEG2 AAC).ts</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200673.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:cfd2661f0d7cfd4a53d64429a670f21d5bd842b6&amp;dn=%5Bshincaps%5D%20Choujun%21%20Choujou-senpai%20-%2012%20%28AT-X%201440x1080%20MPEG2%20AAC%29.ts&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">2.0 GiB</td>
+				<td class="text-center" data-timestamp="1798120852">2026-12-24 14:00</td>
+
+				<td class="text-center">6</td>
+				<td class="text-center">4</td>
+				<td class="text-center">16</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200671" title="[ToonsHub] Agate S02E13-E15 1080p AMZN WEB-DL DDP2.0 H.264 (Japanese Dub)">[ToonsHub] Agate S02E13-E15 1080p AMZN WEB-DL DDP2.0 H.264 (Japanese Dub)</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200671.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:ec7954212cb4f2c5dcbd7be0c8c2a42394dc7131&amp;dn=%5BToonsHub%5D%20Agate%20S02E13-E15%201080p%20AMZN%20WEB-DL%20DDP2.0%20H.264%20%28Japanese%20Dub%29&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">672.8 MiB</td>
+				<td class="text-center" data-timestamp="1798119087">2026-12-24 13:31</td>
+
+				<td class="text-center">20</td>
+				<td class="text-center">3</td>
+				<td class="text-center">106</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200670" title="[ToonsHub] Agate S02E10-E12 1080p AMZN WEB-DL DDP2.0 H.264 (Japanese Dub)">[ToonsHub] Agate S02E10-E12 1080p AMZN WEB-DL DDP2.0 H.264 (Japanese Dub)</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200670.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:d59144118122ed575689b217cb3389ee7846e9d9&amp;dn=%5BToonsHub%5D%20Agate%20S02E10-E12%201080p%20AMZN%20WEB-DL%20DDP2.0%20H.264%20%28Japanese%20Dub%29&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">748.9 MiB</td>
+				<td class="text-center" data-timestamp="1798118931">2026-12-24 13:28</td>
+
+				<td class="text-center">15</td>
+				<td class="text-center">1</td>
+				<td class="text-center">108</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200661" title="[LoliHouse] 与暗黑召唤师秘密恋爱中(无修版) / Dark Summoner to Dekiteiru (UNCENSORED) [01-12 合集][WebRip 1080p HEVC-10bit AAC][无字幕][Fin]">[LoliHouse] 与暗黑召唤师秘密恋爱中(无修版) / Dark Summoner to Dekiteiru (UNCENSORED) [01-12 合集][WebRip 1080p HEVC-10bit AAC][无字幕][Fin]</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200661.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:84de9e77790d1c200b34eef56bb363313d230f7e&amp;dn=%5BLoliHouse%5D%20%E4%B8%8E%E6%9A%97%E9%BB%91%E5%8F%AC%E5%94%A4%E5%B8%88%E7%A7%98%E5%AF%86%E6%81%8B%E7%88%B1%E4%B8%AD%28%E6%97%A0%E4%BF%AE%E7%89%88%29%20%2F%20Dark%20Summoner%20to%20Dekiteiru%20%28UNCENSORED%29%20%5B01-12%20%E5%90%88%E9%9B%86%5D%5BWebRip%201080p%20HEVC-10bit%20AAC%5D%5B%E6%97%A0%E5%AD%97%E5%B9%95%5D%5BFin%5D&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">4.4 GiB</td>
+				<td class="text-center" data-timestamp="1798116045">2026-12-24 12:40</td>
+
+				<td class="text-center">110</td>
+				<td class="text-center">32</td>
+				<td class="text-center">432</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200651" title="[VCB-Studio] 剧场版 我内心的糟糕念头 / Gekijouban Boku no Kokoro no Yabai Yatsu / 劇場版 僕の心のヤバイやつ 10-bit 1080p HEVC BDRip [MOVIE Fin]">[VCB-Studio] 剧场版 我内心的糟糕念头 / Gekijouban Boku no Kokoro no Yabai Yatsu / 劇場版 僕の心のヤバイやつ 10-bit 1080p HEVC BDRip [MOVIE Fin]</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200651.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:145657bbe1c006c56964b27d89640ca63321d41a&amp;dn=%5BVCB-Studio%5D%20%E5%89%A7%E5%9C%BA%E7%89%88%20%E6%88%91%E5%86%85%E5%BF%83%E7%9A%84%E7%B3%9F%E7%B3%95%E5%BF%B5%E5%A4%B4%20%2F%20Gekijouban%20Boku%20no%20Kokoro%20no%20Yabai%20Yatsu%20%2F%20%E5%8A%87%E5%A0%B4%E7%89%88%20%E5%83%95%E3%81%AE%E5%BF%83%E3%81%AE%E3%83%A4%E3%83%90%E3%82%A4%E3%82%84%E3%81%A4%2010-bit%201080p%20HEVC%20BDRip%20%5BMOVIE%20Fin%5D&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">9.1 GiB</td>
+				<td class="text-center" data-timestamp="1798114352">2026-12-24 12:12</td>
+
+				<td class="text-center">123</td>
+				<td class="text-center">27</td>
+				<td class="text-center">309</td>
+			</tr>
+			<tr class="danger">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200644" title="[1983-1985] Cat&#39;s Eye_貓眼(CAT&#39;S EYE キャッツ♥アイ)_TV">[1983-1985] Cat&#39;s Eye_貓眼(CAT&#39;S EYE キャッツ♥アイ)_TV</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200644.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:f05c34db7f91780dfbbbed4b3a742e9360819839&amp;dn=%5B1983-1985%5D%20Cat%27s%20Eye_%E8%B2%93%E7%9C%BC%28CAT%27S%20EYE%20%E3%82%AD%E3%83%A3%E3%83%83%E3%83%84%E2%99%A5%E3%82%A2%E3%82%A4%29_TV&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">346.9 GiB</td>
+				<td class="text-center" data-timestamp="1798112552">2026-12-24 11:42</td>
+
+				<td class="text-center">2</td>
+				<td class="text-center">52</td>
+				<td class="text-center">0</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200621#comments" class="comments" title="1 comment">
+						<i class="fa fa-comments-o"></i>1</a>
+					<a href="/view/2200621" title="[ReinForce] Kizoku Tensei Megumareta Umare kara Saikyou no Chikara o Eru (BDRip 1920x1080 x264 FLAC)">[ReinForce] Kizoku Tensei Megumareta Umare kara Saikyou no Chikara o Eru (BDRip 1920x1080 x264 FLAC)</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200621.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:ccb253952cefab5c06f2c20041e0fe41a4c9bd28&amp;dn=%5BReinForce%5D%20Kizoku%20Tensei%20Megumareta%20Umare%20kara%20Saikyou%20no%20Chikara%20o%20Eru%20%28BDRip%201920x1080%20x264%20FLAC%29&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">14.5 GiB</td>
+				<td class="text-center" data-timestamp="1798102597">2026-12-24 08:56</td>
+
+				<td class="text-center">49</td>
+				<td class="text-center">42</td>
+				<td class="text-center">345</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200613" title="Bakegyamon NCOP NCED DVDRIP">Bakegyamon NCOP NCED DVDRIP</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200613.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:526f4601d7a96eea8414732bc823284053af8eae&amp;dn=Bakegyamon%20NCOP%20NCED%20DVDRIP&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">166.2 MiB</td>
+				<td class="text-center" data-timestamp="1798096250">2026-12-24 07:10</td>
+
+				<td class="text-center">5</td>
+				<td class="text-center">4</td>
+				<td class="text-center">20</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200597" title="[Doomdos] - Di Yi Xulie - S02E03 [4K BILIBILI COM WEB-DL] [The First Order]">[Doomdos] - Di Yi Xulie - S02E03 [4K BILIBILI COM WEB-DL] [The First Order]</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200597.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:fef68368702490ae7d6e857213bf7e39f6030545&amp;dn=%5BDoomdos%5D%20-%20Di%20Yi%20Xulie%20-%20S02E03%20%5B4K%20BILIBILI%20COM%20WEB-DL%5D%20%5BThe%20First%20Order%5D&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">2.5 GiB</td>
+				<td class="text-center" data-timestamp="1798081665">2026-12-24 03:07</td>
+
+				<td class="text-center">6</td>
+				<td class="text-center">4</td>
+				<td class="text-center">29</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200596" title="[ToonsHub] Fairies Albums S03E12 1080p AMZN WEB-DL DDP2.0 H.264 (Bai Yao Pu, Japanese Dub)">[ToonsHub] Fairies Albums S03E12 1080p AMZN WEB-DL DDP2.0 H.264 (Bai Yao Pu, Japanese Dub)</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200596.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:2e00dd2a7faa4341b1a5ab4d8abcc4c98f3aadce&amp;dn=%5BToonsHub%5D%20Fairies%20Albums%20S03E12%201080p%20AMZN%20WEB-DL%20DDP2.0%20H.264%20%28Bai%20Yao%20Pu%2C%20Japanese%20Dub%29&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">520.3 MiB</td>
+				<td class="text-center" data-timestamp="1798081379">2026-12-24 03:02</td>
+
+				<td class="text-center">16</td>
+				<td class="text-center">2</td>
+				<td class="text-center">116</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200595" title="[Doomdos] - Di Yi Xulie - S02E03 [1080p BILIBILI COM WEB-DL] [The First Order]">[Doomdos] - Di Yi Xulie - S02E03 [1080p BILIBILI COM WEB-DL] [The First Order]</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200595.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:91bfc22cae8ccf7426bfee6bb2b9782fc493d6d0&amp;dn=%5BDoomdos%5D%20-%20Di%20Yi%20Xulie%20-%20S02E03%20%5B1080p%20BILIBILI%20COM%20WEB-DL%5D%20%5BThe%20First%20Order%5D&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">949.4 MiB</td>
+				<td class="text-center" data-timestamp="1798081327">2026-12-24 03:02</td>
+
+				<td class="text-center">5</td>
+				<td class="text-center">2</td>
+				<td class="text-center">23</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200458" title="[shincaps] Dark Summoner to Dekiteiru - 12 (BS11 1920x1080 MPEG2 AAC).ts">[shincaps] Dark Summoner to Dekiteiru - 12 (BS11 1920x1080 MPEG2 AAC).ts</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200458.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:b02e4596ca8f5ca8426881cab630f3d4f38b3758&amp;dn=%5Bshincaps%5D%20Dark%20Summoner%20to%20Dekiteiru%20-%2012%20%28BS11%201920x1080%20MPEG2%20AAC%29.ts&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">2.1 GiB</td>
+				<td class="text-center" data-timestamp="1798043445">2026-12-23 16:30</td>
+
+				<td class="text-center">5</td>
+				<td class="text-center">2</td>
+				<td class="text-center">23</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200456" title="[ToonsHub] Kikansha no Mahou wa Tokubetsu desu S02E12 1080p AMZN WEB-DL DDP2.0 H.264 (A Returner&#39;s Magic Should Be Special)">[ToonsHub] Kikansha no Mahou wa Tokubetsu desu S02E12 1080p AMZN WEB-DL DDP2.0 H.264 (A Returner&#39;s Magic Should Be Special)</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200456.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:1bd9993c1223c24afb933afd1021570dbc1e8d6e&amp;dn=%5BToonsHub%5D%20Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%20S02E12%201080p%20AMZN%20WEB-DL%20DDP2.0%20H.264%20%28A%20Returner%27s%20Magic%20Should%20Be%20Special%29&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">539.0 MiB</td>
+				<td class="text-center" data-timestamp="1798043256">2026-12-23 16:27</td>
+
+				<td class="text-center">330</td>
+				<td class="text-center">5</td>
+				<td class="text-center">1553</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200453" title="[shincaps] Kanojo no Tomodachi - 12 (BS11 1920x1080 MPEG2 AAC).ts">[shincaps] Kanojo no Tomodachi - 12 (BS11 1920x1080 MPEG2 AAC).ts</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200453.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:a9b0cc17bdcc3ba44d56c31f7317658add1d55c8&amp;dn=%5Bshincaps%5D%20Kanojo%20no%20Tomodachi%20-%2012%20%28BS11%201920x1080%20MPEG2%20AAC%29.ts&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">2.0 GiB</td>
+				<td class="text-center" data-timestamp="1798042543">2026-12-23 16:15</td>
+
+				<td class="text-center">4</td>
+				<td class="text-center">6</td>
+				<td class="text-center">26</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200443" title="[shincaps] Juuou Mujin Dandivine - 12 (BS11 1920x1080 MPEG2 AAC).ts">[shincaps] Juuou Mujin Dandivine - 12 (BS11 1920x1080 MPEG2 AAC).ts</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200443.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:4ef355216de98cb514bcf543b32605bb662e21c6&amp;dn=%5Bshincaps%5D%20Juuou%20Mujin%20Dandivine%20-%2012%20%28BS11%201920x1080%20MPEG2%20AAC%29.ts&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">4.1 GiB</td>
+				<td class="text-center" data-timestamp="1798041657">2026-12-23 16:00</td>
+
+				<td class="text-center">3</td>
+				<td class="text-center">3</td>
+				<td class="text-center">14</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200441" title="[shincaps] Tantei wa Mou, Shindeiru. Season2 - 12 (BS-NTV 1440x1080 MPEG2 AAC).ts">[shincaps] Tantei wa Mou, Shindeiru. Season2 - 12 (BS-NTV 1440x1080 MPEG2 AAC).ts</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200441.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:a86635c4fa83b188d7171138181ac9b857088b97&amp;dn=%5Bshincaps%5D%20Tantei%20wa%20Mou%2C%20Shindeiru.%20Season2%20-%2012%20%28BS-NTV%201440x1080%20MPEG2%20AAC%29.ts&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">2.5 GiB</td>
+				<td class="text-center" data-timestamp="1798041651">2026-12-23 16:00</td>
+
+				<td class="text-center">3</td>
+				<td class="text-center">4</td>
+				<td class="text-center">20</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200434" title="[ToonsHub] Dandivine S01E12 1080p AMZN WEB-DL DDP2.0 H.264 (Juuоu Mujin Dandivine)">[ToonsHub] Dandivine S01E12 1080p AMZN WEB-DL DDP2.0 H.264 (Juuоu Mujin Dandivine)</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200434.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:6476e2a7178580cc633ec58a4070c0e09b951448&amp;dn=%5BToonsHub%5D%20Dandivine%20S01E12%201080p%20AMZN%20WEB-DL%20DDP2.0%20H.264%20%28Juu%D0%BEu%20Mujin%20Dandivine%29&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">656.1 MiB</td>
+				<td class="text-center" data-timestamp="1798040067">2026-12-23 15:34</td>
+
+				<td class="text-center">33</td>
+				<td class="text-center">3</td>
+				<td class="text-center">279</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200429" title="[shincaps] Sekai Saikyou no Majo, Hajimemashita - 12 (BS11 1920x1080 MPEG2 AAC).ts">[shincaps] Sekai Saikyou no Majo, Hajimemashita - 12 (BS11 1920x1080 MPEG2 AAC).ts</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200429.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:4bbfa33cb6e4bfb490b319516f908a37fba09e4b&amp;dn=%5Bshincaps%5D%20Sekai%20Saikyou%20no%20Majo%2C%20Hajimemashita%20-%2012%20%28BS11%201920x1080%20MPEG2%20AAC%29.ts&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">4.1 GiB</td>
+				<td class="text-center" data-timestamp="1798039867">2026-12-23 15:31</td>
+
+				<td class="text-center">4</td>
+				<td class="text-center">2</td>
+				<td class="text-center">25</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200428" title="[shincaps] Mahou Shoujo Ikusei Keikaku restart - 12 (BS-FUJI 1440x1080 MPEG2 AAC).ts">[shincaps] Mahou Shoujo Ikusei Keikaku restart - 12 (BS-FUJI 1440x1080 MPEG2 AAC).ts</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200428.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:e70d2f796f469f6984c589fbe3fe5a6a092d81ed&amp;dn=%5Bshincaps%5D%20Mahou%20Shoujo%20Ikusei%20Keikaku%20restart%20-%2012%20%28BS-FUJI%201440x1080%20MPEG2%20AAC%29.ts&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">3.6 GiB</td>
+				<td class="text-center" data-timestamp="1798039856">2026-12-23 15:30</td>
+
+				<td class="text-center">3</td>
+				<td class="text-center">5</td>
+				<td class="text-center">19</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200423" title="[shincaps] Kusuriya no Hitorigoto 3rd Season - 12 (NECO 1440x1080 MPEG2 AAC).ts">[shincaps] Kusuriya no Hitorigoto 3rd Season - 12 (NECO 1440x1080 MPEG2 AAC).ts</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200423.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:4cfb7b1ea030fcaee8b85f5c0b2b55cb5967baba&amp;dn=%5Bshincaps%5D%20Kusuriya%20no%20Hitorigoto%203rd%20Season%20-%2012%20%28NECO%201440x1080%20MPEG2%20AAC%29.ts&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">1.8 GiB</td>
+				<td class="text-center" data-timestamp="1798038055">2026-12-23 15:00</td>
+
+				<td class="text-center">19</td>
+				<td class="text-center">2</td>
+				<td class="text-center">107</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200422" title="[shincaps] Kanata Kara - 12 (AT-X 1440x1080 MPEG2 AAC).ts">[shincaps] Kanata Kara - 12 (AT-X 1440x1080 MPEG2 AAC).ts</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200422.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:4b2f58e8d02b58d4674694b1b505cfe022b4c42b&amp;dn=%5Bshincaps%5D%20Kanata%20Kara%20-%2012%20%28AT-X%201440x1080%20MPEG2%20AAC%29.ts&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">1.9 GiB</td>
+				<td class="text-center" data-timestamp="1798038052">2026-12-23 15:00</td>
+
+				<td class="text-center">5</td>
+				<td class="text-center">4</td>
+				<td class="text-center">19</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200406" title="[shincaps] Kami no Niwatsuki Kusunoki-tei - 06 (AT-X 1440x1080 MPEG2 AAC).ts">[shincaps] Kami no Niwatsuki Kusunoki-tei - 06 (AT-X 1440x1080 MPEG2 AAC).ts</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200406.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:142998cd488b1612f2bd03507d0571eae6be7698&amp;dn=%5Bshincaps%5D%20Kami%20no%20Niwatsuki%20Kusunoki-tei%20-%2006%20%28AT-X%201440x1080%20MPEG2%20AAC%29.ts&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">1.8 GiB</td>
+				<td class="text-center" data-timestamp="1798036252">2026-12-23 14:30</td>
+
+				<td class="text-center">6</td>
+				<td class="text-center">4</td>
+				<td class="text-center">33</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200396" title="[shincaps] Yozakura-san Chi no Daisakusen 2nd Season - 22 (AT-X 1440x1080 MPEG2 AAC).ts">[shincaps] Yozakura-san Chi no Daisakusen 2nd Season - 22 (AT-X 1440x1080 MPEG2 AAC).ts</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200396.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:b60cef4cc63d63dfe22bfdbc0d4b98dac5aea033&amp;dn=%5Bshincaps%5D%20Yozakura-san%20Chi%20no%20Daisakusen%202nd%20Season%20-%2022%20%28AT-X%201440x1080%20MPEG2%20AAC%29.ts&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">2.2 GiB</td>
+				<td class="text-center" data-timestamp="1798034448">2026-12-23 14:00</td>
+
+				<td class="text-center">11</td>
+				<td class="text-center">2</td>
+				<td class="text-center">53</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200375" title="[shincaps] Sasaki to Pii-chan Season2 - 12 (AT-X 1440x1080 MPEG2 AAC).ts">[shincaps] Sasaki to Pii-chan Season2 - 12 (AT-X 1440x1080 MPEG2 AAC).ts</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200375.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:160575ca1a7f6c443630916ac3d4939221be7ef2&amp;dn=%5Bshincaps%5D%20Sasaki%20to%20Pii-chan%20Season2%20-%2012%20%28AT-X%201440x1080%20MPEG2%20AAC%29.ts&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">1.9 GiB</td>
+				<td class="text-center" data-timestamp="1798032646">2026-12-23 13:30</td>
+
+				<td class="text-center">6</td>
+				<td class="text-center">2</td>
+				<td class="text-center">26</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200370" title="[AsukaRaws] Sekai Saikyou no Majo, Hajimemashita - 12 (WEB-DL 1280x720 x264 AAC)">[AsukaRaws] Sekai Saikyou no Majo, Hajimemashita - 12 (WEB-DL 1280x720 x264 AAC)</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200370.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:747af65f909450e4c0fa9eefaee91c0e68b94b8f&amp;dn=%5BAsukaRaws%5D%20Sekai%20Saikyou%20no%20Majo%2C%20Hajimemashita%20-%2012%20%28WEB-DL%201280x720%20x264%20AAC%29&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">277.5 MiB</td>
+				<td class="text-center" data-timestamp="1798031842">2026-12-23 13:17</td>
+
+				<td class="text-center">72</td>
+				<td class="text-center">2</td>
+				<td class="text-center">1351</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200369" title="[AsukaRaws] Sasaki to Pii-chan S2 - 12 (WEB-DL 1280x720 x264 AAC)">[AsukaRaws] Sasaki to Pii-chan S2 - 12 (WEB-DL 1280x720 x264 AAC)</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200369.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:988f3362906b763601f5aa9d98ac830568328615&amp;dn=%5BAsukaRaws%5D%20Sasaki%20to%20Pii-chan%20S2%20-%2012%20%28WEB-DL%201280x720%20x264%20AAC%29&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">277.3 MiB</td>
+				<td class="text-center" data-timestamp="1798031576">2026-12-23 13:12</td>
+
+				<td class="text-center">61</td>
+				<td class="text-center">6</td>
+				<td class="text-center">1205</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200360" title="[ToonsHub] Tantei wa mou Shindeiru S02E12 1080p AMZN WEB-DL DDP2.0 H.264 (The Detective is Already Dead)">[ToonsHub] Tantei wa mou Shindeiru S02E12 1080p AMZN WEB-DL DDP2.0 H.264 (The Detective is Already Dead)</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200360.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:cea2c9e7cc39874fa38d5b46ceccc6da9244a628&amp;dn=%5BToonsHub%5D%20Tantei%20wa%20mou%20Shindeiru%20S02E12%201080p%20AMZN%20WEB-DL%20DDP2.0%20H.264%20%28The%20Detective%20is%20Already%20Dead%29&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">385.2 MiB</td>
+				<td class="text-center" data-timestamp="1798030926">2026-12-23 13:02</td>
+
+				<td class="text-center">182</td>
+				<td class="text-center">1</td>
+				<td class="text-center">836</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200357" title="[Gecko] GelPiyo - S01E20 (ゲルぴよ) [TVER.WEB-DL 1080P AVC, AAC][ADC7A866]">[Gecko] GelPiyo - S01E20 (ゲルぴよ) [TVER.WEB-DL 1080P AVC, AAC][ADC7A866]</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200357.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:bbdbf34416d24e4196a62c7a467a298d70e19e51&amp;dn=%5BGecko%5D%20GelPiyo%20-%20S01E20%20%28%E3%82%B2%E3%83%AB%E3%81%B4%E3%82%88%29%20%5BTVER.WEB-DL%201080P%20AVC%2C%20AAC%5D%5BADC7A866%5D&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">92.9 MiB</td>
+				<td class="text-center" data-timestamp="1798030899">2026-12-23 13:01</td>
+
+				<td class="text-center">7</td>
+				<td class="text-center">0</td>
+				<td class="text-center">75</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200347" title="[shincaps] Tantei wa Mou, Shindeiru. Season2 - 12 (AT-X 1440x1080 MPEG2 AAC).ts">[shincaps] Tantei wa Mou, Shindeiru. Season2 - 12 (AT-X 1440x1080 MPEG2 AAC).ts</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200347.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:34ca74b2773ad7ca05681af58547f38637175ee2&amp;dn=%5Bshincaps%5D%20Tantei%20wa%20Mou%2C%20Shindeiru.%20Season2%20-%2012%20%28AT-X%201440x1080%20MPEG2%20AAC%29.ts&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">1.8 GiB</td>
+				<td class="text-center" data-timestamp="1798030845">2026-12-23 13:00</td>
+
+				<td class="text-center">22</td>
+				<td class="text-center">4</td>
+				<td class="text-center">78</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200342" title="[shincaps] Romelia Senki - 12 (AT-X 1440x1080 MPEG2 AAC).ts">[shincaps] Romelia Senki - 12 (AT-X 1440x1080 MPEG2 AAC).ts</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200342.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:8afd20e3538617e68c5db0ca520fc76181c7ca52&amp;dn=%5Bshincaps%5D%20Romelia%20Senki%20-%2012%20%28AT-X%201440x1080%20MPEG2%20AAC%29.ts&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">1.9 GiB</td>
+				<td class="text-center" data-timestamp="1798029042">2026-12-23 12:30</td>
+
+				<td class="text-center">8</td>
+				<td class="text-center">7</td>
+				<td class="text-center">34</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200339" title="[shincaps] Mahou Shoujo Ikusei Keikaku restart - 12 (AT-X 1440x1080 MPEG2 AAC).ts">[shincaps] Mahou Shoujo Ikusei Keikaku restart - 12 (AT-X 1440x1080 MPEG2 AAC).ts</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200339.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:44e9ed53759ecedf372015f616bcfb54837782d6&amp;dn=%5Bshincaps%5D%20Mahou%20Shoujo%20Ikusei%20Keikaku%20restart%20-%2012%20%28AT-X%201440x1080%20MPEG2%20AAC%29.ts&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">2.0 GiB</td>
+				<td class="text-center" data-timestamp="1798027244">2026-12-23 12:00</td>
+
+				<td class="text-center">3</td>
+				<td class="text-center">1</td>
+				<td class="text-center">19</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200338" title="[shincaps] Tensei Goblin Dakedo Shitsumon Aru - 11 (AT-X 1440x1080 MPEG2 AAC).ts">[shincaps] Tensei Goblin Dakedo Shitsumon Aru - 11 (AT-X 1440x1080 MPEG2 AAC).ts</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200338.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:65bce1c707f6318f9c932579949e6a9c18206b76&amp;dn=%5Bshincaps%5D%20Tensei%20Goblin%20Dakedo%20Shitsumon%20Aru%20-%2011%20%28AT-X%201440x1080%20MPEG2%20AAC%29.ts&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">1.9 GiB</td>
+				<td class="text-center" data-timestamp="1798027242">2026-12-23 12:00</td>
+
+				<td class="text-center">3</td>
+				<td class="text-center">2</td>
+				<td class="text-center">32</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200333" title="[7³ACG] Saijo no Osewa: Takane no Hanadarake na Meimonkou de 才女のお世話 高嶺の花だらけな名門校で S1 [BDRip 1080p x265 OPUS]  (Rich Girl Caretaker)">[7³ACG] Saijo no Osewa: Takane no Hanadarake na Meimonkou de 才女のお世話 高嶺の花だらけな名門校で S1 [BDRip 1080p x265 OPUS]  (Rich Girl Caretaker)</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200333.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:f2458425b6b48c305e8a6ec4e9892e242c9311ef&amp;dn=%5B7%C2%B3ACG%5D%20Saijo%20no%20Osewa%3A%20Takane%20no%20Hanadarake%20na%20Meimonkou%20de%20%E6%89%8D%E5%A5%B3%E3%81%AE%E3%81%8A%E4%B8%96%E8%A9%B1%20%E9%AB%98%E5%B6%BA%E3%81%AE%E8%8A%B1%E3%81%A0%E3%82%89%E3%81%91%E3%81%AA%E5%90%8D%E9%96%80%E6%A0%A1%E3%81%A7%20S1%20%5BBDRip%201080p%20x265%20OPUS%5D%20%20%28Rich%20Girl%20Caretaker%29&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">4.8 GiB</td>
+				<td class="text-center" data-timestamp="1798023965">2026-12-23 11:06</td>
+
+				<td class="text-center">15</td>
+				<td class="text-center">5</td>
+				<td class="text-center">124</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200332" title="[7³ACG &amp; ktnbytes] Saijo no Osewa: Takane no Hanadarake na Meimonkou de 才女のお世話 高嶺の花だらけな名門校で S1 [BDRip 1080p AV1 OPUS]  (Rich Girl Caretaker)">[7³ACG &amp; ktnbytes] Saijo no Osewa: Takane no Hanadarake na Meimonkou de 才女のお世話 高嶺の花だらけな名門校で S1 [BDRip 1080p AV1 OPUS]  (Rich Girl Caretaker)</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200332.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:7847e5c7ca873e6544a0da764ecb27f820af5e86&amp;dn=%5B7%C2%B3ACG%20%26%20ktnbytes%5D%20Saijo%20no%20Osewa%3A%20Takane%20no%20Hanadarake%20na%20Meimonkou%20de%20%E6%89%8D%E5%A5%B3%E3%81%AE%E3%81%8A%E4%B8%96%E8%A9%B1%20%E9%AB%98%E5%B6%BA%E3%81%AE%E8%8A%B1%E3%81%A0%E3%82%89%E3%81%91%E3%81%AA%E5%90%8D%E9%96%80%E6%A0%A1%E3%81%A7%20S1%20%5BBDRip%201080p%20AV1%20OPUS%5D%20%20%28Rich%20Girl%20Caretaker%29&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">3.1 GiB</td>
+				<td class="text-center" data-timestamp="1798023952">2026-12-23 11:05</td>
+
+				<td class="text-center">15</td>
+				<td class="text-center">10</td>
+				<td class="text-center">196</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200330" title="[Doomdos] - Wo Shi Bu Bai Chi - S01E1117 [1080p BILIBILI COM WEB-DL]">[Doomdos] - Wo Shi Bu Bai Chi - S01E1117 [1080p BILIBILI COM WEB-DL]</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200330.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:7f2cd5035f95ac53a6897ebefac041ff0e469d3f&amp;dn=%5BDoomdos%5D%20-%20Wo%20Shi%20Bu%20Bai%20Chi%20-%20S01E1117%20%5B1080p%20BILIBILI%20COM%20WEB-DL%5D&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">19.8 MiB</td>
+				<td class="text-center" data-timestamp="1798023656">2026-12-23 11:00</td>
+
+				<td class="text-center">0</td>
+				<td class="text-center">2</td>
+				<td class="text-center">10</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200327" title="[ToonsHub] Chikyuu Daisuki Kikkun S01E26 1080p AMZN WEB-DL DDP2.0 H.264">[ToonsHub] Chikyuu Daisuki Kikkun S01E26 1080p AMZN WEB-DL DDP2.0 H.264</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200327.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:02f95a5b030689398e6a573554c4e698d1ffb4af&amp;dn=%5BToonsHub%5D%20Chikyuu%20Daisuki%20Kikkun%20S01E26%201080p%20AMZN%20WEB-DL%20DDP2.0%20H.264&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">60.8 MiB</td>
+				<td class="text-center" data-timestamp="1798018318">2026-12-23 09:31</td>
+
+				<td class="text-center">10</td>
+				<td class="text-center">1</td>
+				<td class="text-center">93</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200312" title="[AI-Raws] Akane-banashi あかね噺 BDRip 1080p MKV">[AI-Raws] Akane-banashi あかね噺 BDRip 1080p MKV</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200312.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:b4deaddd4b81ca295df93a45ca3c37df9b85654e&amp;dn=%5BAI-Raws%5D%20Akane-banashi%20%E3%81%82%E3%81%8B%E3%81%AD%E5%99%BA%20BDRip%201080p%20MKV&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">23.2 GiB</td>
+				<td class="text-center" data-timestamp="1798007769">2026-12-23 06:36</td>
+
+				<td class="text-center">14</td>
+				<td class="text-center">20</td>
+				<td class="text-center">184</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200294" title="[Doomdos] - San Ti Duanpian Ji Pingxing Zhi Jing - S01E01 [4K BILIBILI COM WEB-DL] [Three-Body Animated Anthology: Parallel Realms]">[Doomdos] - San Ti Duanpian Ji Pingxing Zhi Jing - S01E01 [4K BILIBILI COM WEB-DL] [Three-Body Animated Anthology: Parallel Realms]</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200294.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:c25cc70d04c8f7aef7c5cd71495f71a65d7288d8&amp;dn=%5BDoomdos%5D%20-%20San%20Ti%20Duanpian%20Ji%20Pingxing%20Zhi%20Jing%20-%20S01E01%20%5B4K%20BILIBILI%20COM%20WEB-DL%5D%20%5BThree-Body%20Animated%20Anthology%3A%20Parallel%20Realms%5D&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">2.3 GiB</td>
+				<td class="text-center" data-timestamp="1797995227">2026-12-23 03:07</td>
+
+				<td class="text-center">3</td>
+				<td class="text-center">4</td>
+				<td class="text-center">34</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200293" title="[Doomdos] - San Ti Duanpian Ji Pingxing Zhi Jing - S01E01 [1080p BILIBILI COM WEB-DL] [Three-Body Animated Anthology: Parallel Realms]">[Doomdos] - San Ti Duanpian Ji Pingxing Zhi Jing - S01E01 [1080p BILIBILI COM WEB-DL] [Three-Body Animated Anthology: Parallel Realms]</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200293.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:28436d8fd4ebe757d7fbd59c0dd8a0a8c4dde477&amp;dn=%5BDoomdos%5D%20-%20San%20Ti%20Duanpian%20Ji%20Pingxing%20Zhi%20Jing%20-%20S01E01%20%5B1080p%20BILIBILI%20COM%20WEB-DL%5D%20%5BThree-Body%20Animated%20Anthology%3A%20Parallel%20Realms%5D&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">726.4 MiB</td>
+				<td class="text-center" data-timestamp="1797994904">2026-12-23 03:01</td>
+
+				<td class="text-center">5</td>
+				<td class="text-center">3</td>
+				<td class="text-center">47</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200291#comments" class="comments" title="4 comments">
+						<i class="fa fa-comments-o"></i>4</a>
+					<a href="/view/2200291" title="[BDMV] Noble Reincarnation: Born Blessed, So I&#39;ll Obtain Ultimate Power">[BDMV] Noble Reincarnation: Born Blessed, So I&#39;ll Obtain Ultimate Power</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200291.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:dd772a2d2bddb1d5bf02f6f2a17f9d63bc19b02b&amp;dn=%5BBDMV%5D%20Noble%20Reincarnation%3A%20Born%20Blessed%2C%20So%20I%27ll%20Obtain%20Ultimate%20Power&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">85.4 GiB</td>
+				<td class="text-center" data-timestamp="1797994825">2026-12-23 03:00</td>
+
+				<td class="text-center">16</td>
+				<td class="text-center">18</td>
+				<td class="text-center">162</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200289" title="[Gecko] Mazenchu - S01E01 (マゼンチュ) [TVER.WEB-DL 1080P AVC, AAC][B0D9919B]">[Gecko] Mazenchu - S01E01 (マゼンチュ) [TVER.WEB-DL 1080P AVC, AAC][B0D9919B]</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200289.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:263fdfad6d531e8d2eae1e7cf8745fdf06adb416&amp;dn=%5BGecko%5D%20Mazenchu%20-%20S01E01%20%28%E3%83%9E%E3%82%BC%E3%83%B3%E3%83%81%E3%83%A5%29%20%5BTVER.WEB-DL%201080P%20AVC%2C%20AAC%5D%5BB0D9919B%5D&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">36.1 MiB</td>
+				<td class="text-center" data-timestamp="1797992519">2026-12-23 02:21</td>
+
+				<td class="text-center">7</td>
+				<td class="text-center">2</td>
+				<td class="text-center">67</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200282" title="[H-Enc] 欢迎来到实力至上主义的教室 第四季 / Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 4th Season (BDRip 1080p HEVC FLAC) | Classroom of the Elite 4th Season: Second Year, First Semester">[H-Enc] 欢迎来到实力至上主义的教室 第四季 / Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 4th Season (BDRip 1080p HEVC FLAC) | Classroom of the Elite 4th Season: Second Year, First Semester</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200282.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:98707f0c2862da9b8081dd604337d86efc0b9d5e&amp;dn=%5BH-Enc%5D%20%E6%AC%A2%E8%BF%8E%E6%9D%A5%E5%88%B0%E5%AE%9E%E5%8A%9B%E8%87%B3%E4%B8%8A%E4%B8%BB%E4%B9%89%E7%9A%84%E6%95%99%E5%AE%A4%20%E7%AC%AC%E5%9B%9B%E5%AD%A3%20%2F%20Youkoso%20Jitsuryoku%20Shijou%20Shugi%20no%20Kyoushitsu%20e%204th%20Season%20%28BDRip%201080p%20HEVC%20FLAC%29%20%7C%20Classroom%20of%20the%20Elite%204th%20Season%3A%20Second%20Year%2C%20First%20Semester&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">24.1 GiB</td>
+				<td class="text-center" data-timestamp="1797987530">2026-12-23 00:58</td>
+
+				<td class="text-center">18</td>
+				<td class="text-center">5</td>
+				<td class="text-center">205</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200271" title="[Gecko] mofusand the animation - S01E51 (mofusand animation; Mofusand) [ABEMA.WEB-DL 1080P AVC, AAC][A2F9D57D]">[Gecko] mofusand the animation - S01E51 (mofusand animation; Mofusand) [ABEMA.WEB-DL 1080P AVC, AAC][A2F9D57D]</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200271.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:0372402fe7db75be7e6e63120be399e35b907e51&amp;dn=%5BGecko%5D%20mofusand%20the%20animation%20-%20S01E51%20%28mofusand%20animation%3B%20Mofusand%29%20%5BABEMA.WEB-DL%201080P%20AVC%2C%20AAC%5D%5BA2F9D57D%5D&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">26.6 MiB</td>
+				<td class="text-center" data-timestamp="1797980540">2026-12-22 23:02</td>
+
+				<td class="text-center">15</td>
+				<td class="text-center">0</td>
+				<td class="text-center">137</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200270" title="[ToonsHub] mofusand animation S01E51 1080p AMZN WEB-DL DDP2.0 H.264">[ToonsHub] mofusand animation S01E51 1080p AMZN WEB-DL DDP2.0 H.264</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200270.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:535d056fab6654c3017d64db1a5713aab48a8458&amp;dn=%5BToonsHub%5D%20mofusand%20animation%20S01E51%201080p%20AMZN%20WEB-DL%20DDP2.0%20H.264&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">23.5 MiB</td>
+				<td class="text-center" data-timestamp="1797980501">2026-12-22 23:01</td>
+
+				<td class="text-center">13</td>
+				<td class="text-center">0</td>
+				<td class="text-center">112</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200220#comments" class="comments" title="2 comments">
+						<i class="fa fa-comments-o"></i>2</a>
+					<a href="/view/2200220" title="[ReinForce] Nageki no Bourei wa Intai Shitai (BDRip 1920x1080 x264 FLAC)">[ReinForce] Nageki no Bourei wa Intai Shitai (BDRip 1920x1080 x264 FLAC)</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200220.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:64c0ff29326f324b7c4fdc8ce6ed2330ede0ea44&amp;dn=%5BReinForce%5D%20Nageki%20no%20Bourei%20wa%20Intai%20Shitai%20%28BDRip%201920x1080%20x264%20FLAC%29&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">31.4 GiB</td>
+				<td class="text-center" data-timestamp="1797965554">2026-12-22 18:52</td>
+
+				<td class="text-center">25</td>
+				<td class="text-center">21</td>
+				<td class="text-center">417</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200175" title="[AsukaRaws] Chitose-kun wa Ramune Bin no Naka - 24 (WEB-DL 1280x720 x264 AAC)">[AsukaRaws] Chitose-kun wa Ramune Bin no Naka - 24 (WEB-DL 1280x720 x264 AAC)</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200175.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:de48b84f9eee6097b4887acc18397b208581cf84&amp;dn=%5BAsukaRaws%5D%20Chitose-kun%20wa%20Ramune%20Bin%20no%20Naka%20-%2024%20%28WEB-DL%201280x720%20x264%20AAC%29&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">277.2 MiB</td>
+				<td class="text-center" data-timestamp="1797957805">2026-12-22 16:43</td>
+
+				<td class="text-center">32</td>
+				<td class="text-center">0</td>
+				<td class="text-center">767</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200149" title="[7³ACG] Hanaori-san wa Tensei shitemo Kenka ga Shitai 花織さんは転生しても喧嘩がしたい S1 [BDRip 1080p x265 OPUS]">[7³ACG] Hanaori-san wa Tensei shitemo Kenka ga Shitai 花織さんは転生しても喧嘩がしたい S1 [BDRip 1080p x265 OPUS]</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200149.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:7ae1d14161f89451fe1ddb52b821d2247b8bbea5&amp;dn=%5B7%C2%B3ACG%5D%20Hanaori-san%20wa%20Tensei%20shitemo%20Kenka%20ga%20Shitai%20%E8%8A%B1%E7%B9%94%E3%81%95%E3%82%93%E3%81%AF%E8%BB%A2%E7%94%9F%E3%81%97%E3%81%A6%E3%82%82%E5%96%A7%E5%98%A9%E3%81%8C%E3%81%97%E3%81%9F%E3%81%84%20S1%20%5BBDRip%201080p%20x265%20OPUS%5D&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">6.1 GiB</td>
+				<td class="text-center" data-timestamp="1797955293">2026-12-22 16:01</td>
+
+				<td class="text-center">8</td>
+				<td class="text-center">5</td>
+				<td class="text-center">120</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200148" title="[7³ACG &amp; ktnbytes] Hanaori-san wa Tensei shitemo Kenka ga Shitai 花織さんは転生しても喧嘩がしたい S1 [BDRip 1080p AV1 OPUS]">[7³ACG &amp; ktnbytes] Hanaori-san wa Tensei shitemo Kenka ga Shitai 花織さんは転生しても喧嘩がしたい S1 [BDRip 1080p AV1 OPUS]</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200148.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:c07474deef8dd0440e9f26e49d0c80821483beac&amp;dn=%5B7%C2%B3ACG%20%26%20ktnbytes%5D%20Hanaori-san%20wa%20Tensei%20shitemo%20Kenka%20ga%20Shitai%20%E8%8A%B1%E7%B9%94%E3%81%95%E3%82%93%E3%81%AF%E8%BB%A2%E7%94%9F%E3%81%97%E3%81%A6%E3%82%82%E5%96%A7%E5%98%A9%E3%81%8C%E3%81%97%E3%81%9F%E3%81%84%20S1%20%5BBDRip%201080p%20AV1%20OPUS%5D&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">3.9 GiB</td>
+				<td class="text-center" data-timestamp="1797955290">2026-12-22 16:01</td>
+
+				<td class="text-center">11</td>
+				<td class="text-center">8</td>
+				<td class="text-center">194</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200146" title="[shincaps] Chitose-kun wa Ramune Bin no Naka - 24 (BS11 1920x1080 MPEG2 AAC).ts">[shincaps] Chitose-kun wa Ramune Bin no Naka - 24 (BS11 1920x1080 MPEG2 AAC).ts</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200146.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:0d765e8e1b3cf82aa0dbb30dacc7dddca00ed47f&amp;dn=%5Bshincaps%5D%20Chitose-kun%20wa%20Ramune%20Bin%20no%20Naka%20-%2024%20%28BS11%201920x1080%20MPEG2%20AAC%29.ts&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">4.1 GiB</td>
+				<td class="text-center" data-timestamp="1797955283">2026-12-22 16:01</td>
+
+				<td class="text-center">4</td>
+				<td class="text-center">1</td>
+				<td class="text-center">26</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200144" title="[shincaps] DARK MACHINE THE ANIMATION - 10 (BS-FUJI 1440x1080 MPEG2 AAC).ts">[shincaps] DARK MACHINE THE ANIMATION - 10 (BS-FUJI 1440x1080 MPEG2 AAC).ts</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200144.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:9a223d535872e0a68e046fca1fab2d4a49d7fa6d&amp;dn=%5Bshincaps%5D%20DARK%20MACHINE%20THE%20ANIMATION%20-%2010%20%28BS-FUJI%201440x1080%20MPEG2%20AAC%29.ts&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">2.5 GiB</td>
+				<td class="text-center" data-timestamp="1797955262">2026-12-22 16:01</td>
+
+				<td class="text-center">3</td>
+				<td class="text-center">4</td>
+				<td class="text-center">15</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200142" title="[shincaps] Kyouran Reijou Nia Liston ~Byoujaku Reijou ni Tensei Shita Kamigoroshi no Bujin no Karei Naru Musouroku~ - 12 (BS-NTV 1440x1080 MPEG2 AAC).ts">[shincaps] Kyouran Reijou Nia Liston ~Byoujaku Reijou ni Tensei Shita Kamigoroshi no Bujin no Karei Naru Musouroku~ - 12 (BS-NTV 1440x1080 MPEG2 AAC).ts</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200142.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:37e71a673ad42211def88dc36a4d2149d6ad339d&amp;dn=%5Bshincaps%5D%20Kyouran%20Reijou%20Nia%20Liston%20~Byoujaku%20Reijou%20ni%20Tensei%20Shita%20Kamigoroshi%20no%20Bujin%20no%20Karei%20Naru%20Musouroku~%20-%2012%20%28BS-NTV%201440x1080%20MPEG2%20AAC%29.ts&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">2.6 GiB</td>
+				<td class="text-center" data-timestamp="1797955257">2026-12-22 16:00</td>
+
+				<td class="text-center">5</td>
+				<td class="text-center">3</td>
+				<td class="text-center">29</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200141" title="[AsukaRaws] Cheat Fuyo Majutsushi Second Life - 12 (WEB-DL 1280x720 x264 AAC)">[AsukaRaws] Cheat Fuyo Majutsushi Second Life - 12 (WEB-DL 1280x720 x264 AAC)</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200141.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:cc2520b13582e66ecae8a3f5e485e95d1c243108&amp;dn=%5BAsukaRaws%5D%20Cheat%20Fuyo%20Majutsushi%20Second%20Life%20-%2012%20%28WEB-DL%201280x720%20x264%20AAC%29&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">277.1 MiB</td>
+				<td class="text-center" data-timestamp="1797954952">2026-12-22 15:55</td>
+
+				<td class="text-center">61</td>
+				<td class="text-center">0</td>
+				<td class="text-center">1409</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200121" title="[shincaps] High School Fleet - 12 (BS11 1920x1080 MPEG2 AAC).ts">[shincaps] High School Fleet - 12 (BS11 1920x1080 MPEG2 AAC).ts</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200121.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:9eb262f6e333e2e2c9f55bc978e0408a6b9c88c6&amp;dn=%5Bshincaps%5D%20High%20School%20Fleet%20-%2012%20%28BS11%201920x1080%20MPEG2%20AAC%29.ts&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">4.1 GiB</td>
+				<td class="text-center" data-timestamp="1797953469">2026-12-22 15:31</td>
+
+				<td class="text-center">2</td>
+				<td class="text-center">2</td>
+				<td class="text-center">15</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200101" title="[shincaps] Battle Spirits [Re] ~Zekkai no Kuu~ - 11 (BS-NTV 1440x1080 MPEG2 AAC).ts">[shincaps] Battle Spirits [Re] ~Zekkai no Kuu~ - 11 (BS-NTV 1440x1080 MPEG2 AAC).ts</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200101.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:8231119ed1240aaa4244112da2e38f7b52a93100&amp;dn=%5Bshincaps%5D%20Battle%20Spirits%20%5BRe%5D%20~Zekkai%20no%20Kuu~%20-%2011%20%28BS-NTV%201440x1080%20MPEG2%20AAC%29.ts&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">2.5 GiB</td>
+				<td class="text-center" data-timestamp="1797951673">2026-12-22 15:01</td>
+
+				<td class="text-center">2</td>
+				<td class="text-center">1</td>
+				<td class="text-center">17</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200100" title="[shincaps] Seitokai ni mo Ana wa Aru! - 11 (AT-X 1440x1080 MPEG2 AAC).ts">[shincaps] Seitokai ni mo Ana wa Aru! - 11 (AT-X 1440x1080 MPEG2 AAC).ts</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200100.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:af59d7722ec19637a1f3b54c78a33134d9ac5a26&amp;dn=%5Bshincaps%5D%20Seitokai%20ni%20mo%20Ana%20wa%20Aru%21%20-%2011%20%28AT-X%201440x1080%20MPEG2%20AAC%29.ts&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">2.0 GiB</td>
+				<td class="text-center" data-timestamp="1797951656">2026-12-22 15:00</td>
+
+				<td class="text-center">11</td>
+				<td class="text-center">2</td>
+				<td class="text-center">49</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200099" title="[shincaps] Shiotaiou no Satou-san ga Ore ni Dake Amai - 12 (BS-TBS 1440x1080 MPEG2 AAC).ts">[shincaps] Shiotaiou no Satou-san ga Ore ni Dake Amai - 12 (BS-TBS 1440x1080 MPEG2 AAC).ts</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200099.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:c8f73baf9a9da25ffc1260d102b283bc3cf7cf7b&amp;dn=%5Bshincaps%5D%20Shiotaiou%20no%20Satou-san%20ga%20Ore%20ni%20Dake%20Amai%20-%2012%20%28BS-TBS%201440x1080%20MPEG2%20AAC%29.ts&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">2.3 GiB</td>
+				<td class="text-center" data-timestamp="1797951653">2026-12-22 15:00</td>
+
+				<td class="text-center">2</td>
+				<td class="text-center">1</td>
+				<td class="text-center">18</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200067" title="[shincaps] Chitose-kun wa Ramune Bin no Naka - 24 (AT-X 1440x1080 MPEG2 AAC).ts">[shincaps] Chitose-kun wa Ramune Bin no Naka - 24 (AT-X 1440x1080 MPEG2 AAC).ts</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200067.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:e89b9f21fdc77204caab85db81bc48d6382dffed&amp;dn=%5Bshincaps%5D%20Chitose-kun%20wa%20Ramune%20Bin%20no%20Naka%20-%2024%20%28AT-X%201440x1080%20MPEG2%20AAC%29.ts&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">2.0 GiB</td>
+				<td class="text-center" data-timestamp="1797949846">2026-12-22 14:30</td>
+
+				<td class="text-center">34</td>
+				<td class="text-center">4</td>
+				<td class="text-center">152</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200063" title="[AsukaRaws] Kyouran Reijou Nia Liston - 12 (WEB-DL 1280x720 x264 AAC)">[AsukaRaws] Kyouran Reijou Nia Liston - 12 (WEB-DL 1280x720 x264 AAC)</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200063.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:6bed15a89863215a06d437fb931bdfb7cbc80f69&amp;dn=%5BAsukaRaws%5D%20Kyouran%20Reijou%20Nia%20Liston%20-%2012%20%28WEB-DL%201280x720%20x264%20AAC%29&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">280.4 MiB</td>
+				<td class="text-center" data-timestamp="1797949235">2026-12-22 14:20</td>
+
+				<td class="text-center">61</td>
+				<td class="text-center">4</td>
+				<td class="text-center">1826</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200058" title="[shincaps] Mezametara Saikyou Soubi to Uchuusen-mochi Datta no de, Ikkodate Mezashite Youhei to Shite Jiyuu ni Ikitai - 12 (AT-X 1440x1080 MPEG2 AAC).ts">[shincaps] Mezametara Saikyou Soubi to Uchuusen-mochi Datta no de, Ikkodate Mezashite Youhei to Shite Jiyuu ni Ikitai - 12 (AT-X 1440x1080 MPEG2 AAC).ts</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200058.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:9e3bc392f924148d11e7f1b86ff8ac0971625b3d&amp;dn=%5Bshincaps%5D%20Mezametara%20Saikyou%20Soubi%20to%20Uchuusen-mochi%20Datta%20no%20de%2C%20Ikkodate%20Mezashite%20Youhei%20to%20Shite%20Jiyuu%20ni%20Ikitai%20-%2012%20%28AT-X%201440x1080%20MPEG2%20AAC%29.ts&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">2.0 GiB</td>
+				<td class="text-center" data-timestamp="1797948045">2026-12-22 14:00</td>
+
+				<td class="text-center">6</td>
+				<td class="text-center">2</td>
+				<td class="text-center">21</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200041" title="[shincaps] TANK CHAIR - 12 (AT-X 1440x1080 MPEG2 AAC).ts">[shincaps] TANK CHAIR - 12 (AT-X 1440x1080 MPEG2 AAC).ts</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200041.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:96cfbaef3c3b921972c271537ff1787e77d23acb&amp;dn=%5Bshincaps%5D%20TANK%20CHAIR%20-%2012%20%28AT-X%201440x1080%20MPEG2%20AAC%29.ts&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">2.0 GiB</td>
+				<td class="text-center" data-timestamp="1797946255">2026-12-22 13:30</td>
+
+				<td class="text-center">4</td>
+				<td class="text-center">2</td>
+				<td class="text-center">16</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200024" title="[NanakoRaws] Yozakura-san Chi no Daisakusen S2 - 23 (CBC TV 1080p HEVC AAC)">[NanakoRaws] Yozakura-san Chi no Daisakusen S2 - 23 (CBC TV 1080p HEVC AAC)</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200024.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:8860094cb7a9fed56a294331ba5134062bf0c070&amp;dn=%5BNanakoRaws%5D%20Yozakura-san%20Chi%20no%20Daisakusen%20S2%20-%2023%20%28CBC%20TV%201080p%20HEVC%20AAC%29&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">362.2 MiB</td>
+				<td class="text-center" data-timestamp="1797944969">2026-12-22 13:09</td>
+
+				<td class="text-center">13</td>
+				<td class="text-center">2</td>
+				<td class="text-center">166</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200022" title="[NanakoRaws] Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta - 12 END (AT-X TV 1080p HEVC AAC)">[NanakoRaws] Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta - 12 END (AT-X TV 1080p HEVC AAC)</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200022.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:4f5e6dca9b77173560c9135f63487924d2762264&amp;dn=%5BNanakoRaws%5D%20Yowaki%20Max%20Reijou%20nanoni%2C%20Ratsuwan%20Konyakusha-sama%20no%20Kake%20ni%20Notte%20Shimatta%20-%2012%20END%20%28AT-X%20TV%201080p%20HEVC%20AAC%29&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">245.5 MiB</td>
+				<td class="text-center" data-timestamp="1797944939">2026-12-22 13:08</td>
+
+				<td class="text-center">18</td>
+				<td class="text-center">3</td>
+				<td class="text-center">341</td>
+			</tr>
+			<tr class="default">
+				<td>
+					<a href="/?c=1_4" title="Anime - Raw">
+						<img src="/static/img/icons/nyaa/1_4.png" alt="Anime - Raw" class="category-icon">
+					</a>
+				</td>
+				<td colspan="2">
+					<a href="/view/2200021" title="[NanakoRaws] Tetsuryou! - 11 (AT-X TV 1080p HEVC AAC)">[NanakoRaws] Tetsuryou! - 11 (AT-X TV 1080p HEVC AAC)</a>
+				</td>
+				<td class="text-center">
+					<a href="/download/2200021.torrent"><i class="fa fa-fw fa-download"></i></a>
+					<a href="magnet:?xt=urn:btih:27014126ce26a30780ca5bd44d61062c7461119a&amp;dn=%5BNanakoRaws%5D%20Tetsuryou%21%20-%2011%20%28AT-X%20TV%201080p%20HEVC%20AAC%29&amp;tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"><i class="fa fa-fw fa-magnet"></i></a>
+				</td>
+				<td class="text-center">301.6 MiB</td>
+				<td class="text-center" data-timestamp="1797944918">2026-12-22 13:08</td>
+
+				<td class="text-center">11</td>
+				<td class="text-center">2</td>
+				<td class="text-center">218</td>
+			</tr>
+		</tbody>
+	</table>
+</div>
+
+<div class="center">
+	<nav>
+  <ul class="pagination">
+    <li class="disabled"><a href="#">&laquo;</a></li>
+        <li class="active"><a href="#">1 <span class="sr-only">(current)</span></a></li>
+        <li><a href="/?f=0&amp;c=1_4&amp;q=&amp;p=2">2</a></li>
+        <li><a href="/?f=0&amp;c=1_4&amp;q=&amp;p=3">3</a></li>
+        <li><a href="/?f=0&amp;c=1_4&amp;q=&amp;p=4">4</a></li>
+        <li><a href="/?f=0&amp;c=1_4&amp;q=&amp;p=5">5</a></li>
+        <li><a href="/?f=0&amp;c=1_4&amp;q=&amp;p=6">6</a></li>
+
+    <li><a rel="next" href="/?f=0&amp;c=1_4&amp;q=&amp;p=2">&raquo;</a></li>
+</ul>
+</nav>
+
+</div>
+		</div> <!-- /container -->
+
+		<footer style="text-align: center;">
+			<p>Dark Mode: <a href="#" id="themeToggle">Toggle</a></p>
+		</footer>
+	</body>
+</html>

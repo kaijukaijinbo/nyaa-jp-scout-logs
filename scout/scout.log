@@ -1,0 +1,70 @@
+2026-12-25T06:25:30Z  nyaa_jp_scout Step 1 (Scout), agent: Vellum Otter
+2026-12-25T06:25:30Z  Python 3.11.9 on Windows-10-10.0.26300-SP0
+2026-12-25T06:25:30Z  [1/6] GitHub (optional)
+2026-12-25T06:25:42Z  token: present
+2026-12-25T06:25:42Z  [2/6] Checking the repository
+2026-12-25T06:25:43Z  github GET / -> HTTP 404
+2026-12-25T06:25:43Z  the token cannot see kaijukaijinbo/nyaa-jp-scout-logs (HTTP 404).
+2026-12-25T06:26:26Z  token: present
+2026-12-25T06:26:26Z  github GET / -> HTTP 404
+2026-12-25T06:26:26Z  the token cannot see kaijukaijinbo/nyaa-jp-scout-logs (HTTP 404).
+2026-12-25T06:26:29Z  token: present
+2026-12-25T06:26:30Z  github GET / -> HTTP 404
+2026-12-25T06:26:30Z  the token cannot see kaijukaijinbo/nyaa-jp-scout-logs (HTTP 404).
+2026-12-25T06:26:30Z  continuing without GitHub; the results will be packed into scout.zip
+2026-12-25T06:26:30Z  [3/6] Reading nyaa.si (slowly, on purpose)
+2026-12-25T06:26:31Z  fetch https://nyaa.si/?f=0&c=1_4&q=Frieren -> HTTP 200, 114795 bytes
+2026-12-25T06:26:31Z  saved scout/nyaa_sample.html (114795 bytes)
+2026-12-25T06:26:34Z  fetch https://nyaa.si/?f=0&c=1_4&q=Frieren&p=2 -> HTTP 200, 111903 bytes
+2026-12-25T06:26:34Z  saved scout/nyaa_sample_p2.html (111903 bytes)
+2026-12-25T06:26:38Z  fetch https://nyaa.si/?f=0&c=1_4&q= -> HTTP 200, 18027 bytes
+2026-12-25T06:26:38Z  saved scout/nyaa_sample_latest.html (18027 bytes)
+2026-12-25T06:26:42Z  fetch https://nyaa.si/?f=0&c=1_4&q=NF -> HTTP 200, 112557 bytes
+2026-12-25T06:26:45Z  fetch https://nyaa.si/?f=0&c=1_4&q=AMZN -> HTTP 200, 114032 bytes
+2026-12-25T06:26:49Z  fetch https://nyaa.si/?f=0&c=1_4&q=DSNP -> HTTP 200, 113818 bytes
+2026-12-25T06:26:53Z  fetch https://nyaa.si/?f=0&c=1_4&q=CR -> HTTP 200, 119815 bytes
+2026-12-25T06:26:57Z  fetch https://nyaa.si/?f=0&c=1_4&q=JPN+sub -> HTTP 200, 87247 bytes
+2026-12-25T06:27:00Z  fetch https://nyaa.si/?f=0&c=1_4&q=%E6%97%A5%E6%9C%AC%E8%AA%9E%E5%AD%97%E5%B9%95 -> HTTP 200, 38238 bytes
+2026-12-25T06:27:00Z  saved scout/nyaa_titles_sample.jsonl (22501 bytes)
+2026-12-25T06:27:00Z  saved scout/nyaa_structure_report.md (5160 bytes)
+2026-12-25T06:27:00Z  [4/6] Checking this PC and Ollama
+2026-12-25T06:27:00Z  command: nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv,noheader -> exit 0
+2026-12-25T06:27:07Z  command: powershell -NoProfile -Command Get-CimInstance Win32_VideoController | Select-Object Name,AdapterRAM,DriverVersion | ConvertTo-Json -Compress -> exit 0
+2026-12-25T06:27:07Z  ollama GET /api/tags -> HTTP 200
+2026-12-25T06:27:07Z  saved scout/ollama_tags.json (1469 bytes)
+2026-12-25T06:27:07Z  using model gemma4:12b (smallest installed model; none fits the GPU memory budget)
+2026-12-25T06:27:07Z  [5/6] Testing three prompt variants (the first answer is slow while the model loads)
+2026-12-25T06:29:54Z  ollama chat model=gemma4:12b variant=zero_shot -> 167.1s, valid
+2026-12-25T06:29:54Z  ollama GET /api/ps -> HTTP 200
+2026-12-25T06:30:34Z  ollama chat model=gemma4:12b variant=zero_shot -> 40.4s, valid
+2026-12-25T06:31:12Z  ollama chat model=gemma4:12b variant=zero_shot -> 37.5s, valid
+2026-12-25T06:31:52Z  ollama chat model=gemma4:12b variant=zero_shot -> 40.4s, valid
+2026-12-25T06:32:28Z  ollama chat model=gemma4:12b variant=zero_shot -> 35.2s, valid
+2026-12-25T06:33:09Z  ollama chat model=gemma4:12b variant=zero_shot -> 41.4s, valid
+2026-12-25T06:33:43Z  ollama chat model=gemma4:12b variant=zero_shot -> 33.6s, valid
+2026-12-25T06:34:29Z  ollama chat model=gemma4:12b variant=zero_shot -> 46.2s, valid
+2026-12-25T06:34:49Z  ollama chat model=gemma4:12b variant=few_shot -> 20.5s, valid
+2026-12-25T06:35:13Z  ollama chat model=gemma4:12b variant=few_shot -> 23.3s, valid
+2026-12-25T06:35:39Z  ollama chat model=gemma4:12b variant=few_shot -> 26.8s, valid
+2026-12-25T06:36:10Z  ollama chat model=gemma4:12b variant=few_shot -> 30.1s, valid
+2026-12-25T06:36:56Z  ollama chat model=gemma4:12b variant=few_shot -> 46.8s, valid
+2026-12-25T06:37:34Z  ollama chat model=gemma4:12b variant=few_shot -> 37.8s, valid
+2026-12-25T06:38:03Z  ollama chat model=gemma4:12b variant=few_shot -> 29.1s, valid
+2026-12-25T06:38:39Z  ollama chat model=gemma4:12b variant=few_shot -> 35.8s, valid
+2026-12-25T06:39:07Z  ollama chat model=gemma4:12b variant=few_shot_reasoning_first -> 27.8s, valid
+2026-12-25T06:39:29Z  ollama chat model=gemma4:12b variant=few_shot_reasoning_first -> 21.8s, valid
+2026-12-25T06:39:52Z  ollama chat model=gemma4:12b variant=few_shot_reasoning_first -> 22.9s, valid
+2026-12-25T06:40:24Z  ollama chat model=gemma4:12b variant=few_shot_reasoning_first -> 31.9s, valid
+2026-12-25T06:40:50Z  ollama chat model=gemma4:12b variant=few_shot_reasoning_first -> 27.0s, valid
+2026-12-25T06:41:14Z  ollama chat model=gemma4:12b variant=few_shot_reasoning_first -> 23.7s, valid
+2026-12-25T06:41:38Z  ollama chat model=gemma4:12b variant=few_shot_reasoning_first -> 23.7s, valid
+2026-12-25T06:42:04Z  ollama chat model=gemma4:12b variant=few_shot_reasoning_first -> 26.3s, valid
+2026-12-25T06:42:04Z  [6/6] Writing reports
+2026-12-25T06:42:04Z  ollama GET /api/version -> HTTP 200
+2026-12-25T06:42:04Z  saved scout/ollama_response_sample.json (7464 bytes)
+2026-12-25T06:42:04Z  saved scout/machine_specs.json (1224 bytes)
+2026-12-25T06:42:04Z  saved scout/prompt_variant_trials.md (11649 bytes)
+2026-12-25T06:42:04Z  saved scout/decisions.md (2281 bytes)
+2026-12-25T06:42:04Z  saved scout/MANIFEST.md (899 bytes)
+2026-12-25T06:44:30Z  correction by Vellum Otter, offline: unpacked gzip body of nyaa_sample_latest.html and rewrote the affected lines of nyaa_structure_report.md and decisions.md
+2026-12-25T18:24:20Z  ran 24 ollama chat calls with think=false, mean 6.0 s

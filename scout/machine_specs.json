@@ -1,0 +1,34 @@
+{
+  "os": "Windows",
+  "os_release": "10",
+  "os_version": "10.0.26300",
+  "python_version": "3.11.9",
+  "cpu": "Intel64 Family 6 Model 151 Stepping 5, GenuineIntel",
+  "total_ram_bytes": 16984231936,
+  "total_ram_gib": 15.8,
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 4060",
+    "vram_mib": 8188,
+    "note": "VRAM comes from nvidia-smi. WMI AdapterRAM is a 32-bit field and caps near 4 GB.",
+    "commands": [
+      {
+        "command": "nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv,noheader",
+        "exit_code": 0,
+        "raw_output": "NVIDIA GeForce RTX 4060, 8188 MiB, 621.47"
+      },
+      {
+        "command": "powershell -NoProfile -Command Get-CimInstance Win32_VideoController | Select-Object Name,AdapterRAM,DriverVersion | ConvertTo-Json -Compress",
+        "exit_code": 0,
+        "raw_output": "{\"Name\":\"NVIDIA GeForce RTX 4060\",\"AdapterRAM\":4293918720,\"DriverVersion\":\"32.0.16.2147\"}"
+      }
+    ]
+  },
+  "model_storage": {
+    "model_storage_path": "~\\.ollama\\models",
+    "exists": true,
+    "free_bytes": 100154576896,
+    "total_bytes": 999036022784
+  },
+  "ollama_version": "0.40.26",
+  "model_placement": "100% of the loaded model is in GPU memory (/api/ps)"
+}
